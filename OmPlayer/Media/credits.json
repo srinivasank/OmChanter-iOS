@@ -1,0 +1,245 @@
+[
+  {
+    "kind": "audio",
+    "resource": "om",
+    "title": "Om pro.ogg",
+    "author": "Tito Dutta",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOm_pro.ogg"
+  },
+  {
+    "kind": "audio",
+    "resource": "om_soft",
+    "title": "Om.ogg",
+    "author": "Tito Dutta",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOm.ogg"
+  },
+  {
+    "kind": "audio",
+    "resource": "om_tat_sat",
+    "title": "Om tat sat pro.ogg",
+    "author": "Tito Dutta",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOm_tat_sat_pro.ogg"
+  },
+  {
+    "kind": "audio",
+    "resource": "gayatri",
+    "title": "Gayatri mantra.ogg",
+    "author": "Wilfredor",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGayatri_mantra.ogg"
+  },
+  {
+    "kind": "audio",
+    "resource": "gayatri_vedic",
+    "title": "Gayatri Mantra as it is.ogg",
+    "author": "Rameshvar",
+    "license": "FAL",
+    "licenseUrl": "http://artlibre.org/licence/lal/en",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGayatri_Mantra_as_it_is.ogg"
+  },
+  {
+    "kind": "audio",
+    "resource": "mahamrityunjaya",
+    "title": "Mrityunjaya.ogg",
+    "author": "Rameshvar",
+    "license": "FAL",
+    "licenseUrl": "http://artlibre.org/licence/lal/en",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMrityunjaya.ogg"
+  },
+  {
+    "kind": "audio",
+    "resource": "om_namah_shivaya",
+    "title": "Om Namah Shivaya audio.wav",
+    "author": "शिव साहिल",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOm_Namah_Shivaya_audio.wav"
+  },
+  {
+    "kind": "audio",
+    "resource": "om_mani_padme_hum",
+    "title": "Om Mani Peme Hung.vorb.oga",
+    "author": "VolodyA! V Anarhist",
+    "license": "FAL",
+    "licenseUrl": "http://artlibre.org/licence/lal/en",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOm_Mani_Peme_Hung.vorb.oga"
+  },
+  {
+    "kind": "audio",
+    "resource": "buddham_saranam",
+    "title": "Buddham Saranam Gacchami - Male Voice, with Female Chorus.oga",
+    "author": "Hariharan",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABuddham_Saranam_Gacchami_-_Male_Voice%2C_with_Female_Chorus.oga"
+  },
+  {
+    "kind": "audio",
+    "resource": "nepal_prayer",
+    "title": "Buddhist prayer in Nepal.ogg",
+    "author": "Davide Mauro",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABuddhist_prayer_in_Nepal.ogg"
+  },
+  {
+    "kind": "audio",
+    "resource": "singing_bowl",
+    "title": "SingingBowl1.ogg",
+    "author": "BambooBeast",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASingingBowl1.ogg"
+  },
+  {
+    "kind": "audio",
+    "resource": "singing_bowl_long",
+    "title": "Small tibetan singing bowl.ogg",
+    "author": "Cassa342",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASmall_tibetan_singing_bowl.ogg"
+  },
+  {
+    "kind": "audio",
+    "resource": "gong",
+    "title": "Gong55.ogg",
+    "author": "stephan",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGong55.ogg"
+  },
+  {
+    "kind": "audio",
+    "resource": "bell",
+    "title": "Bell-ring.flac",
+    "author": "qubodup",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABell-ring.flac"
+  },
+  {
+    "kind": "image",
+    "resource": "img_om",
+    "title": "Om Symbol at Kanaka Durga Temple.jpg",
+    "author": "Krishna Chaitanya Velaga",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOm_Symbol_at_Kanaka_Durga_Temple.jpg"
+  },
+  {
+    "kind": "image",
+    "resource": "img_mandala",
+    "title": "Golden Mandala with Om symbol at Hindu temple in Malaysia.jpg",
+    "author": "Michael Coghlan from Adelaide, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGolden_Mandala_with_Om_symbol_at_Hindu_temple_in_Malaysia.jpg"
+  },
+  {
+    "kind": "image",
+    "resource": "img_lotus",
+    "title": "Nelumbo nucifera 01.JPG",
+    "author": "Prenn",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANelumbo_nucifera_01.JPG"
+  },
+  {
+    "kind": "image",
+    "resource": "img_shiva",
+    "title": "Giant Shiva Linga, Hampi.jpg",
+    "author": "Dey.sandip",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGiant_Shiva_Linga%2C_Hampi.jpg"
+  },
+  {
+    "kind": "image",
+    "resource": "img_buddha",
+    "title": "Large Gautama Buddha statue in Buddha Park of Ravangla, Sikkim.jpg",
+    "author": "Subhrajyoti07",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALarge_Gautama_Buddha_statue_in_Buddha_Park_of_Ravangla%2C_Sikkim.jpg"
+  },
+  {
+    "kind": "image",
+    "resource": "img_bells",
+    "title": "Sarbamangala Temple -The bells.jpg",
+    "author": "Arup1981",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASarbamangala_Temple_-The_bells.jpg"
+  },
+  {
+    "kind": "image",
+    "resource": "img_bell_pavilion",
+    "title": "Bell Pavilion at Buseoksa 01.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABell_Pavilion_at_Buseoksa_01.jpg"
+  },
+  {
+    "kind": "image",
+    "resource": "img_diya",
+    "title": "Diya at a wedding in Tamil Nadu 01.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADiya_at_a_wedding_in_Tamil_Nadu_01.jpg"
+  },
+  {
+    "kind": "image",
+    "resource": "img_prayer_flags",
+    "title": "Prayer flags in Boudhanath.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3APrayer_flags_in_Boudhanath.jpg"
+  },
+  {
+    "kind": "image",
+    "resource": "img_gong",
+    "title": "Nezu Museum Gong-20091020-RM-111948.jpg",
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANezu_Museum_Gong-20091020-RM-111948.jpg"
+  },
+  {
+    "kind": "image",
+    "resource": "img_bodhgaya",
+    "title": "Animesh Lochan Chaitya, Mahabodhi temple complex, Bodhgaya, India.jpg",
+    "author": "Rohit Sharma",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAnimesh_Lochan_Chaitya%2C_Mahabodhi_temple_complex%2C_Bodhgaya%2C_India.jpg"
+  },
+  {
+    "kind": "image",
+    "resource": "img_ganges",
+    "title": "Boats at sunrise Ganges River Varanasi Uttar Pradesh Schwiki.jpg",
+    "author": "Schwiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABoats_at_sunrise_Ganges_River_Varanasi_Uttar_Pradesh_Schwiki.jpg"
+  },
+  {
+    "kind": "image",
+    "resource": "img_himalaya",
+    "title": "The Sunrise of Kanchenhunga, Himalaya,Sikkim.jpg",
+    "author": "Schowdhuri",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AThe_Sunrise_of_Kanchenhunga%2C_Himalaya%2CSikkim.jpg"
+  }
+]
