@@ -1,4 +1,4 @@
-name: OmPlayer
+name: OmChanter
 options:
   bundleIdPrefix: net.srinivasank
   deploymentTarget:
@@ -9,28 +9,31 @@ settings:
     MARKETING_VERSION: "1.0"
     CURRENT_PROJECT_VERSION: "1"
 targets:
-  OmPlayer:
+  OmChanter:
     type: application
     platform: iOS
     sources:
-      - path: OmPlayer
+      - path: OmChanter
         excludes:
           - Media
-      - path: OmPlayer/Media
+      - path: OmChanter/Media
         type: folder
         buildPhase: resources
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: net.srinivasank.omplayer
-        PRODUCT_NAME: OmPlayer
+        PRODUCT_BUNDLE_IDENTIFIER: net.srinivasank.omchanter
+        DEVELOPMENT_TEAM: BDKPJ8H8L3
+        CODE_SIGN_STYLE: Automatic
+        PRODUCT_NAME: OmChanter
         TARGETED_DEVICE_FAMILY: "1,2"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_CFBundleDisplayName: Om Player
+        INFOPLIST_KEY_CFBundleDisplayName: Om Chanter
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
     info:
-      path: OmPlayer/Info.plist
+      path: OmChanter/Info.plist
       properties:
         UIBackgroundModes: [audio]
+        ITSAppUsesNonExemptEncryption: false

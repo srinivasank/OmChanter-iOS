@@ -113,7 +113,7 @@ private struct Hero: View {
                                startPoint: .top, endPoint: .bottom)
                 VStack(alignment: .leading, spacing: 2) {
                     Text("ॐ").font(.system(size: 56)).foregroundStyle(Theme.saffronLight)
-                    Text("Om Player").font(.largeTitle.weight(.regular)).foregroundStyle(.white)
+                    Text("Om Chanter").font(.largeTitle.weight(.regular)).foregroundStyle(.white)
                     Text("Chants, mantras and bells").font(.subheadline).foregroundStyle(.white.opacity(0.87))
                 }
                 .padding(.horizontal, 20)

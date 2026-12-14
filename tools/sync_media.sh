@@ -4,7 +4,7 @@
 set -e
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
 RES="$HERE/../app/src/main/res"
-OUT="$HERE/OmPlayer/Media"
+OUT="$HERE/OmChanter/Media"
 mkdir -p "$OUT/Audio" "$OUT/Images"
 
 for f in "$RES"/raw/*.ogg; do

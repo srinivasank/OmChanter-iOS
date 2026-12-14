@@ -1,7 +1,7 @@
 // Renders the Android launcher lotus as transparent layers for the Liquid Glass icon (AppIcon.icon).
 // iOS 26+ renders them as glass with dark, clear and tinted variants; the build also flattens
 // the icon for older iOS. The saffron background is the icon's fill, set in icon.json.
-// Usage: swift tools/make_icon.swift OmPlayer/AppIcon.icon/Assets
+// Usage: swift tools/make_icon.swift OmChanter/AppIcon.icon/Assets
 import AppKit
 
 let size = 1024

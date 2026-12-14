@@ -1,0 +1,365 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E96C8903B9F38C1E4543865 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 376A47E31F46E8FF65DA6DFC /* AppIcon.icon */; };
+		4B2FA9BFC855EA13BA3DEBFD /* OmChanterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E9E56142B605E94C367DB4 /* OmChanterApp.swift */; };
+		78F68C067A26D16D9694F933 /* Track.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B7C6C45129763FB2B2708F0 /* Track.swift */; };
+		85B557D35FF5B42F81B4BB1D /* PlayerPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D931BC4F4A0F4BAEB9544A8 /* PlayerPanel.swift */; };
+		8A5BD1FC5E37A7B4BF9294A2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 314C84582E2636FCD1794090 /* ContentView.swift */; };
+		A03A7B4035B3D9AE2878A194 /* Media in Resources */ = {isa = PBXBuildFile; fileRef = 004E49B2376A4B843750991E /* Media */; };
+		AA9F4A79A71A32367FD36376 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = E91D05642E9E167E16C25981 /* Player.swift */; };
+		D2F32F139417551A77674EFC /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D60B0C75215651FE350E4CD /* Theme.swift */; };
+		D9BEA30245E75420067CDB95 /* CreditsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9FDA7DBB5972585C8635FB2 /* CreditsView.swift */; };
+		DE4A9EB914D6A798FFEAA39F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8B43FE840449480B08FCC24C /* Assets.xcassets */; };
+		EC3F42EE0A6FC0EFC66B06A5 /* Images.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD917256BFA7F0FCD2B944A /* Images.swift */; };
+		FBF6F86D5B7BF71BEEC668F6 /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F130DE04D0176CD501EE190 /* Library.swift */; };
+		FFADBC4B041D596518D60C59 /* Glass.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D33175D8291E8E54467F5B /* Glass.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		004E49B2376A4B843750991E /* Media */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Media; path = OmChanter/Media; sourceTree = SOURCE_ROOT; };
+		0060B07758A78E5C63E66F62 /* OmChanter.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OmChanter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0D60B0C75215651FE350E4CD /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		0D931BC4F4A0F4BAEB9544A8 /* PlayerPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerPanel.swift; sourceTree = "<group>"; };
+		314C84582E2636FCD1794090 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		376A47E31F46E8FF65DA6DFC /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		3F130DE04D0176CD501EE190 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		6B7C6C45129763FB2B2708F0 /* Track.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track.swift; sourceTree = "<group>"; };
+		8B43FE840449480B08FCC24C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B2E9E56142B605E94C367DB4 /* OmChanterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OmChanterApp.swift; sourceTree = "<group>"; };
+		B9FDA7DBB5972585C8635FB2 /* CreditsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreditsView.swift; sourceTree = "<group>"; };
+		BFD917256BFA7F0FCD2B944A /* Images.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Images.swift; sourceTree = "<group>"; };
+		E91D05642E9E167E16C25981 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		E9D33175D8291E8E54467F5B /* Glass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glass.swift; sourceTree = "<group>"; };
+		EEBA0A57A7791DD92CC1BBD6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		16460F92CBF37E183AEA1FA2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0060B07758A78E5C63E66F62 /* OmChanter.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8A313F0B2378818901C204DC = {
+			isa = PBXGroup;
+			children = (
+				004E49B2376A4B843750991E /* Media */,
+				B41B8541F8275FD16ADB693A /* OmChanter */,
+				16460F92CBF37E183AEA1FA2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B41B8541F8275FD16ADB693A /* OmChanter */ = {
+			isa = PBXGroup;
+			children = (
+				376A47E31F46E8FF65DA6DFC /* AppIcon.icon */,
+				8B43FE840449480B08FCC24C /* Assets.xcassets */,
+				314C84582E2636FCD1794090 /* ContentView.swift */,
+				B9FDA7DBB5972585C8635FB2 /* CreditsView.swift */,
+				E9D33175D8291E8E54467F5B /* Glass.swift */,
+				BFD917256BFA7F0FCD2B944A /* Images.swift */,
+				EEBA0A57A7791DD92CC1BBD6 /* Info.plist */,
+				3F130DE04D0176CD501EE190 /* Library.swift */,
+				B2E9E56142B605E94C367DB4 /* OmChanterApp.swift */,
+				E91D05642E9E167E16C25981 /* Player.swift */,
+				0D931BC4F4A0F4BAEB9544A8 /* PlayerPanel.swift */,
+				0D60B0C75215651FE350E4CD /* Theme.swift */,
+				6B7C6C45129763FB2B2708F0 /* Track.swift */,
+			);
+			path = OmChanter;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D81E55A8C17FDBDD6FBD04CC /* OmChanter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2339EEFEE0C5ED953FF6DA1B /* Build configuration list for PBXNativeTarget "OmChanter" */;
+			buildPhases = (
+				7FE723180DE839FA39840E71 /* Sources */,
+				7E547EBEF68906F4F72EB117 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OmChanter;
+			packageProductDependencies = (
+			);
+			productName = OmChanter;
+			productReference = 0060B07758A78E5C63E66F62 /* OmChanter.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		86CE5D1CCDE378EB88FDD9E9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					D81E55A8C17FDBDD6FBD04CC = {
+						DevelopmentTeam = BDKPJ8H8L3;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 88ACB0989F0DD22456ED6CE9 /* Build configuration list for PBXProject "OmChanter" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8A313F0B2378818901C204DC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 16460F92CBF37E183AEA1FA2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D81E55A8C17FDBDD6FBD04CC /* OmChanter */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7E547EBEF68906F4F72EB117 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E96C8903B9F38C1E4543865 /* AppIcon.icon in Resources */,
+				DE4A9EB914D6A798FFEAA39F /* Assets.xcassets in Resources */,
+				A03A7B4035B3D9AE2878A194 /* Media in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7FE723180DE839FA39840E71 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A5BD1FC5E37A7B4BF9294A2 /* ContentView.swift in Sources */,
+				D9BEA30245E75420067CDB95 /* CreditsView.swift in Sources */,
+				FFADBC4B041D596518D60C59 /* Glass.swift in Sources */,
+				EC3F42EE0A6FC0EFC66B06A5 /* Images.swift in Sources */,
+				FBF6F86D5B7BF71BEEC668F6 /* Library.swift in Sources */,
+				4B2FA9BFC855EA13BA3DEBFD /* OmChanterApp.swift in Sources */,
+				AA9F4A79A71A32367FD36376 /* Player.swift in Sources */,
+				85B557D35FF5B42F81B4BB1D /* PlayerPanel.swift in Sources */,
+				D2F32F139417551A77674EFC /* Theme.swift in Sources */,
+				78F68C067A26D16D9694F933 /* Track.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		270F3B608A520BD9B31AFF6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = BDKPJ8H8L3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OmChanter/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Om Chanter";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.srinivasank.omchanter;
+				PRODUCT_NAME = OmChanter;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4B41A42801B04CE3C0AF1785 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		60F64849E9BF891859FDFC51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B12E336B574EB1F24B074E9B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = BDKPJ8H8L3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OmChanter/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Om Chanter";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.srinivasank.omchanter;
+				PRODUCT_NAME = OmChanter;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2339EEFEE0C5ED953FF6DA1B /* Build configuration list for PBXNativeTarget "OmChanter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				270F3B608A520BD9B31AFF6B /* Debug */,
+				B12E336B574EB1F24B074E9B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		88ACB0989F0DD22456ED6CE9 /* Build configuration list for PBXProject "OmChanter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4B41A42801B04CE3C0AF1785 /* Debug */,
+				60F64849E9BF891859FDFC51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 86CE5D1CCDE378EB88FDD9E9 /* Project object */;
+}

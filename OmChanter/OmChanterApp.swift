@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct OmPlayerApp: App {
+struct OmChanterApp: App {
     @StateObject private var library = Library()
     @StateObject private var player = Player()
     @AppStorage(Appearance.storageKey) private var appearance = Appearance.system
