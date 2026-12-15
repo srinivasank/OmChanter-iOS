@@ -27,6 +27,6 @@ Both pages are served by GitHub Pages from `docs/`.
 
 ## License
 
-Om Chanter is copyleft. The code is licensed under [GPL-3.0](LICENSE), and the media under the terms in
-[LICENSE-MEDIA.md](LICENSE-MEDIA.md): the developer's own audio and images under CC BY-SA 4.0, and
-third-party Wikimedia Commons works under the licenses listed in `OmChanter/Media/credits.json`.
+Om Chanter is copyleft: the code is licensed under [GPL-3.0](LICENSE). Media licensing is in
+[LICENSE-MEDIA.md](LICENSE-MEDIA.md): Wikimedia Commons works keep the licenses listed in
+`OmChanter/Media/credits.json`; all other audio was generated with ElevenLabs and all other images with DALL·E.

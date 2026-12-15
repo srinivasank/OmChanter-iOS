@@ -21,11 +21,18 @@ struct CreditsView: View {
 
     var body: some View {
         List {
-            Text("All bundled recordings and photographs come from Wikimedia Commons and are used under their free licenses. Audio you add yourself stays on your device.")
+            Text("The recordings and photographs listed below come from Wikimedia Commons and are used under their free licenses. All other chants and sounds were generated with ElevenLabs, and all other illustrations with DALL·E. Audio you add yourself stays on your device.")
                 .foregroundStyle(Theme.onSurface)
                 .listRowBackground(Theme.surface)
             group("Recordings", kind: "audio")
             group("Photographs", kind: "image")
+            SwiftUI.Section("AI-generated") {
+                Text("Chants, mantras, bells and other sounds not listed above: generated with ElevenLabs.")
+                Text("Illustrations not listed above: generated with DALL·E (OpenAI).")
+            }
+            .font(.subheadline)
+            .foregroundStyle(Theme.onSurface)
+            .listRowBackground(Theme.surface)
         }
         .scrollContentBackground(.hidden)
         .background(Theme.background)

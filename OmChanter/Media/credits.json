@@ -10,48 +10,12 @@
   },
   {
     "kind": "audio",
-    "resource": "om_soft",
-    "title": "Om.ogg",
-    "author": "Tito Dutta",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File%3AOm.ogg"
-  },
-  {
-    "kind": "audio",
-    "resource": "om_tat_sat",
-    "title": "Om tat sat pro.ogg",
-    "author": "Tito Dutta",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3AOm_tat_sat_pro.ogg"
-  },
-  {
-    "kind": "audio",
     "resource": "gayatri",
     "title": "Gayatri mantra.ogg",
     "author": "Wilfredor",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File%3AGayatri_mantra.ogg"
-  },
-  {
-    "kind": "audio",
-    "resource": "gayatri_vedic",
-    "title": "Gayatri Mantra as it is.ogg",
-    "author": "Rameshvar",
-    "license": "FAL",
-    "licenseUrl": "http://artlibre.org/licence/lal/en",
-    "source": "https://commons.wikimedia.org/wiki/File%3AGayatri_Mantra_as_it_is.ogg"
-  },
-  {
-    "kind": "audio",
-    "resource": "mahamrityunjaya",
-    "title": "Mrityunjaya.ogg",
-    "author": "Rameshvar",
-    "license": "FAL",
-    "licenseUrl": "http://artlibre.org/licence/lal/en",
-    "source": "https://commons.wikimedia.org/wiki/File%3AMrityunjaya.ogg"
   },
   {
     "kind": "audio",
@@ -64,33 +28,6 @@
   },
   {
     "kind": "audio",
-    "resource": "om_mani_padme_hum",
-    "title": "Om Mani Peme Hung.vorb.oga",
-    "author": "VolodyA! V Anarhist",
-    "license": "FAL",
-    "licenseUrl": "http://artlibre.org/licence/lal/en",
-    "source": "https://commons.wikimedia.org/wiki/File%3AOm_Mani_Peme_Hung.vorb.oga"
-  },
-  {
-    "kind": "audio",
-    "resource": "buddham_saranam",
-    "title": "Buddham Saranam Gacchami - Male Voice, with Female Chorus.oga",
-    "author": "Hariharan",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File%3ABuddham_Saranam_Gacchami_-_Male_Voice%2C_with_Female_Chorus.oga"
-  },
-  {
-    "kind": "audio",
-    "resource": "nepal_prayer",
-    "title": "Buddhist prayer in Nepal.ogg",
-    "author": "Davide Mauro",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ABuddhist_prayer_in_Nepal.ogg"
-  },
-  {
-    "kind": "audio",
     "resource": "singing_bowl",
     "title": "SingingBowl1.ogg",
     "author": "BambooBeast",
@@ -100,30 +37,12 @@
   },
   {
     "kind": "audio",
-    "resource": "singing_bowl_long",
-    "title": "Small tibetan singing bowl.ogg",
-    "author": "Cassa342",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File%3ASmall_tibetan_singing_bowl.ogg"
-  },
-  {
-    "kind": "audio",
     "resource": "gong",
     "title": "Gong55.ogg",
     "author": "stephan",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File%3AGong55.ogg"
-  },
-  {
-    "kind": "audio",
-    "resource": "bell",
-    "title": "Bell-ring.flac",
-    "author": "qubodup",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File%3ABell-ring.flac"
   },
   {
     "kind": "image",

@@ -2,13 +2,13 @@
 
 The source code of Om Chanter is licensed under the GNU General Public License v3.0 (see `LICENSE`).
 
-The audio and images in `OmChanter/Media` are licensed separately:
+The audio and images in `OmChanter/Media` come from two sources:
 
-- **Third-party works** listed in `OmChanter/Media/credits.json` (from Wikimedia Commons) keep their
-  original licenses — CC0, CC BY-SA 3.0, CC BY-SA 4.0 or Free Art License — as recorded there for each
-  file, with author and source. The app shows these credits on its Credits screen.
-- **All other audio and images** are © 2026 Srinivasan Kumar and licensed under
-  [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
-
-You may share and adapt the media, including commercially, as long as you give appropriate credit and
-distribute your contributions under the same license.
+- **Wikimedia Commons works** listed in `OmChanter/Media/credits.json` keep their original licenses
+  (CC0, CC BY-SA 2.0/3.0/4.0, Free Art License or public domain), as recorded there for each file with
+  its author and source. The app shows these credits on its Credits screen. If you reuse them, follow
+  their licenses.
+- **AI-generated works**: every other file. The chants, mantras, bells and other sounds were generated
+  with [ElevenLabs](https://elevenlabs.io); the illustrations were generated with
+  [DALL·E](https://openai.com/dall-e) (OpenAI). No copyright is claimed in this AI-generated material,
+  and it is provided free to reuse, subject to the terms of the service that generated it.
